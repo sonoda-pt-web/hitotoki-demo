@@ -118,3 +118,9 @@ details p { padding-bottom: 16px; color: var(--sub); font-size: 15px; }
 .menu-block + .menu-block { margin-top: 28px; }
 .menu-block h3 { font-family: var(--serif); font-size: 19px; }
 .menu-block p { font-size: 14px; color: var(--sub); margin: 4px 0 10px; }
+
+.rform { display: grid; gap: 14px; background: #fff; border-radius: 14px; padding: 22px 20px; }
+.rform label { display: grid; gap: 6px; font-size: 14px; font-weight: 700; }
+.rform input, .rform select, .rform textarea { font: inherit; font-weight: 400; font-size: 16px; padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--base); color: var(--ink); }
+.rform button { cursor: pointer; margin-top: 6px; }
+.rform__done { background: var(--tint); border-radius: 10px; padding: 12px; font-size: 14px; }

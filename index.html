@@ -17,7 +17,7 @@
 <header class="header">
   <div class="container header__inner">
     <a href="#top" class="logo"><span class="logo__sub">からだ改善温活サロン</span><span class="logo__main">ひととき</span></a>
-    <a href="https://www.instagram.com/onkatsu_hitotoki/" class="header__tel" target="_blank" rel="noopener">DMで予約</a>
+    <a href="#reserve" class="header__tel">予約する</a>
   </div>
 </header>
 
@@ -30,8 +30,8 @@
       <p class="hero__lead">整体・リラクゼーション・足裏・頭のケアまで。<br>夜23時まで受付しているので、<br>お仕事帰りにも寄れます。</p>
       <div class="hero__price"><span>料金</span><b>リラクゼーション60分 4,500円</b></div>
       <div class="hero__cta">
-        <a class="btn btn--main" href="https://www.instagram.com/onkatsu_hitotoki/" target="_blank" rel="noopener">InstagramのDMで予約する</a>
-        <a class="btn" href="tel:0977858015">電話で予約する</a>
+        <a class="btn btn--main" href="#reserve">ネットで予約する</a>
+        <a class="btn" href="https://www.instagram.com/onkatsu_hitotoki/" target="_blank" rel="noopener">InstagramのDMで予約</a>
       </div>
       <p class="hero__time">11:00〜23:00（最終受付）</p>
     </div>
@@ -111,10 +111,35 @@
     <div class="container">
       <h2 class="title"><span>FLOW</span>ご予約の方法</h2>
       <ol class="flow">
-        <li><b>1</b><div><h3>InstagramのDMか電話で</h3><p>ご希望のメニューと日時を送ってください。</p></div></li>
+        <li><b>1</b><div><h3>ネット予約・DM・電話で</h3><p>下の予約フォームから、ご希望のメニューと日時を送ってください。</p></div></li>
         <li><b>2</b><div><h3>ご来店</h3><p>グランメールビルの2階です。</p></div></li>
         <li><b>3</b><div><h3>施術</h3><p>気になるところをお聞きしてから始めます（お店に確認）</p></div></li>
       </ol>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="reserve">
+    <div class="container">
+      <h2 class="title"><span>RESERVE</span>ネット予約</h2>
+      <p class="note" style="margin:0 0 20px">※見本のため、送信しても予約はされません。実際のサイトでは、お店のメールやLINEに届く形にできます</p>
+      <form class="rform" onsubmit="event.preventDefault();this.querySelector('.rform__done').hidden=false;">
+        <label>メニュー<select required>
+          <option value="">選んでください</option>
+          <option>リラクゼーション 30分（3,000円）</option><option>リラクゼーション 60分（4,500円）</option><option>リラクゼーション 90分</option>
+          <option>整体コース（5,000円）</option>
+          <option>リフレクソロジー 30分（3,500円）</option><option>リフレクソロジー 60分（5,000円）</option>
+          <option>ドライヘッドスパ 15分（1,500円）</option><option>ドライヘッドスパ 30分（3,000円）</option>
+        </select></label>
+        <label>第1希望の日時<input type="datetime-local" required></label>
+        <label>第2希望の日時<input type="datetime-local"></label>
+        <label>お名前<input type="text" required placeholder="例）別府 花子"></label>
+        <label>電話番号<input type="tel" required placeholder="例）090-0000-0000"></label>
+        <label>ご来店は<select><option>はじめて</option><option>2回目以降</option></select></label>
+        <label>気になるところ（任意）<textarea rows="3" placeholder="例）肩と首がつらい、目が疲れている など"></textarea></label>
+        <button class="btn btn--main" type="submit">予約をリクエストする</button>
+        <p class="rform__done" hidden>見本のため送信はされません。実際のサイトでは、ここでお店に予約のリクエストが届きます。</p>
+      </form>
+      <p class="small" style="margin-top:16px">InstagramのDM・お電話（<a href="tel:0977858015">0977-85-8015</a>）でもご予約いただけます</p>
     </div>
   </section>
 
@@ -135,7 +160,7 @@
   <section class="section section--tint" id="faq">
     <div class="container">
       <h2 class="title"><span>FAQ</span>よくある質問</h2>
-      <details><summary>InstagramのDMで予約できますか？</summary><p>はい。DMでもご予約をお受けしています。</p></details>
+      <details><summary>ネット以外でも予約できますか？</summary><p>InstagramのDMとお電話でもご予約をお受けしています。</p></details>
       <details><summary>遅い時間でも大丈夫ですか？</summary><p>23時が最終受付です。お仕事帰りにもどうぞ。</p></details>
       <details><summary>どのメニューを選べばいいか分かりません</summary><p>迷ったら、ご予約のときに気になるところを教えてください（お店に確認）</p></details>
     </div>
@@ -145,8 +170,8 @@
     <div class="container">
       <p class="cta__title">ご予約・ご相談はお気軽に</p>
       <div class="hero__cta">
-        <a class="btn btn--main" href="https://www.instagram.com/onkatsu_hitotoki/" target="_blank" rel="noopener">InstagramのDMで予約する</a>
-        <a class="btn" href="tel:0977858015">電話で予約する</a>
+        <a class="btn btn--main" href="#reserve">ネットで予約する</a>
+        <a class="btn" href="https://www.instagram.com/onkatsu_hitotoki/" target="_blank" rel="noopener">InstagramのDMで予約</a>
       </div>
     </div>
   </section>
@@ -162,7 +187,7 @@
 </footer>
 
 <div class="sp-bar">
-  <a href="https://www.instagram.com/onkatsu_hitotoki/" target="_blank" rel="noopener">DMで予約</a>
+  <a href="#reserve">ネット予約</a>
   <a href="tel:0977858015">電話する</a>
 </div>
 
